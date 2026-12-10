@@ -4,8 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
+<meta name="description" content="Demo reports for HVAC & plumbing shops: lead follow-up, unsold-estimate recovery and database reactivation. $350/$650/$950 per month or per-outcome pricing. Free video audit, then a 14-21 day pilot. No sales call." />
 <link rel="icon" href="data:," />
-<title>Demo Reports Kit — Growth Package · $349/mo</title>
+<title>Demo Reports Kit — Lead Follow-Up &amp; Estimate Recovery · rackelez</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -128,104 +129,131 @@
   footer a{color:var(--mint)}
   @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
   @media print{.topbar{display:none}body{background:#fff;color:#000}.report{box-shadow:none;break-inside:avoid}}
+
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
+  @media(max-width:860px){.tiers{grid-template-columns:1fr}}
+  .tier{background:#FFFFFF;border:1px solid var(--line-dark);border-radius:18px;padding:22px}
+  .tier.featured{border:2px solid var(--mint-dark)}
+  .tier .tname{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600}
+  .tier .tamt{font-family:"Anton","Arial Narrow",sans-serif;font-size:52px;line-height:1;font-weight:400;transform:skewX(-5deg);color:var(--ink);margin:10px 0 4px}
+  .tier .tamt span{font-size:16px;font-weight:600;color:#3C3C4C}
+  .tier p{margin:0 0 12px;color:#3C3C4C;font-size:14.5px}
+  .outcome{background:var(--navy-2);color:var(--white);border-radius:18px;padding:22px}
+  .outcome h4{margin:0 0 6px;font-size:19px}.outcome p{margin:0;color:#C9C9D6;font-size:14.5px}
+  .outcome b{color:var(--mint)}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
-  <div class="brand">rackelez<span>Demo Reports Kit · $349/mo</span></div>
+  <div class="brand">rackelez<span>Demo Reports Kit · HVAC &amp; Plumbing</span></div>
   <nav class="nav" aria-label="Kit sections">
-    <a href="#gap">1 · Google</a><a href="#leak">2 · Calls</a><a href="#chair">3 · Bookings</a><a href="#growth">Growth</a><a href="#booking">Booking</a><a href="#pricing">Price</a>
+    <a href="#leads">1 · Leads</a><a href="#estimates">2 · Estimates</a><a href="#reactivation">3 · Reactivation</a><a href="#flow">How it starts</a><a href="#pricing">Price</a>
   </nav>
 </div></header>
 
 <main class="wrap">
   <div class="hero">
     <span class="pill amber">● Demo — sample business, sample numbers</span>
-    <h1>Your business is leaking money in <em>3 places.</em></h1>
-    <p class="lede"><strong>Found. Answered. Booked.</strong> 3 fixes. 1 package.</p>
+    <h1>Your next job is hiding in your <em>follow-up.</em></h1>
+    <p class="lede"><strong>Lead Follow-Up. Estimate Recovery. Reactivation.</strong> One system, installed for you — for HVAC &amp; plumbing shops.</p>
 
     <div class="leaks">
-      <a class="leak" href="#gap"><span class="n">Leak 1 · Invisible</span><span class="big">11 reviews</span><h3>Can't find you</h3><p>Top competitor: 214.</p><div class="fix"><b>Fix →</b> Profile + review engine</div></a>
-      <a class="leak" href="#leak"><span class="n">Leak 2 · Unanswered</span><span class="big">~62%</span><h3>Calls ring out</h3><p>Callers move on.</p><div class="fix"><b>Fix →</b> Text back in &lt;30 sec</div></a>
-      <a class="leak" href="#chair"><span class="n">Leak 3 · Empty chairs</span><span class="big">~23%</span><h3>Bookings don't show</h3><p>Slot expires that day.</p><div class="fix"><b>Fix →</b> Booking + reminders + backfill</div></a>
+      <a class="leak" href="#leads"><span class="n">Leak 1 · Answered too late</span><span class="big">~62%</span><h3>Calls ring out</h3><p>Most web leads wait hours for a first reply.</p><div class="fix"><b>Fix →</b> Reply in under a minute, 24/7</div></a>
+      <a class="leak" href="#estimates"><span class="n">Leak 2 · Estimates die</span><span class="big">Day 1–30</span><h3>Quotes go silent</h3><p>Sent once, never chased again.</p><div class="fix"><b>Fix →</b> Polite chase on day 1, 3, 7, 14, 30</div></a>
+      <a class="leak" href="#reactivation"><span class="n">Leak 3 · List untouched</span><span class="big">100%</span><h3>Past customers ignored</h3><p>Your cheapest future jobs, sitting in invoices.</p><div class="fix"><b>Fix →</b> Seasonal reactivation campaigns</div></a>
     </div>
 
-    <div class="price-strip" aria-label="Package price">
-      <div class="amt">$349<span> /mo</span></div>
+    <div class="price-strip" aria-label="Pricing summary">
+      <div class="amt">$350–$950<span> /mo</span></div>
       <ul>
-        <li>All 3 systems — done for you</li>
-        <li>Live in Month 1</li>
-        <li>Monthly report, real numbers</li>
+        <li>Three tiers — pick your level of done</li>
+        <li>Per-outcome pricing available instead</li>
+        <li>Starts with a free video audit, then a pilot</li>
       </ul>
-      <p>No ranking guarantee. No fake reviews. Texting at cost, agreed up front.</p>
+      <p>No call. No meeting. No pressure. No ranking or revenue guarantees — what we guarantee is the follow-up happens, every time.</p>
     </div>
-    <p style="font-size:12.5px;color:var(--muted);margin-top:12px">Sample business: “Riverside Dental Studio, Austin, TX” — fictional, DEMO only. Market stats are real &amp; sourced in footer.</p>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:12px">Sample business: “Summit Air &amp; Plumbing, Dallas, TX” — fictional, DEMO only. Market stats are real &amp; sourced in footer.</p>
   </div>
 
   <!-- REPORT 1 -->
-  <section id="gap" class="block" aria-labelledby="gap-h">
-    <div class="sec-head"><h2 id="gap-h">Leak 1 — Invisible</h2><p>Demo Report 1 · Google Gap Report</p></div>
+  <section id="leads" class="block" aria-labelledby="leads-h">
+    <div class="sec-head"><h2 id="leads-h">Leak 1 — Answered too late</h2><p>Demo Report 1 · Lead Follow-Up Report</p></div>
     <article class="report">
       <div class="report-head">
-        <div><span class="pill amber">Demo · Sample data</span><h3>Riverside Dental Studio — Austin, TX</h3></div>
-        <div class="score"><div class="label" style="margin:0">Profile score</div><b>54 / 100</b><div style="font-size:13px;color:var(--muted)">Competitors: 91 / 100</div></div>
-      </div>
-      <div class="report-body">
-        <span class="giant">11 vs 214</span>
-        <p class="giant-label">Reviews — you vs. top competitor. Shoppers choose them first.</p>
-        <div class="bars" role="img" aria-label="Bar chart: Riverside Dental 11 reviews, competitor A 214, competitor B 187, competitor C 142">
-          <div class="bar-row"><span>Riverside (you)</span><div class="bar-track"><div class="bar-fill you" style="width:5%"></div></div><b>11</b></div>
-          <div class="bar-row"><span>Competitor A</span><div class="bar-track"><div class="bar-fill top" style="width:100%"></div></div><b>214</b></div>
-          <div class="bar-row"><span>Competitor B</span><div class="bar-track"><div class="bar-fill" style="width:87%"></div></div><b>187</b></div>
-          <div class="bar-row"><span>Competitor C</span><div class="bar-track"><div class="bar-fill" style="width:66%"></div></div><b>142</b></div>
-        </div>
-        <ul class="bullets">
-          <li><strong>47%</strong>&nbsp;of buyers skip businesses under 20 reviews. <a href="https://makeitloud.net/research/online-reviews-and-local-buying-decisions/" target="_blank" rel="noopener">BrightLocal 2026</a></li>
-          <li><strong>Fix:</strong>&nbsp;profile rebuilt + same-day review requests + every review answered.</li>
-          <li><strong>Never:</strong>&nbsp;bought, paid-for, or filtered reviews — FTC rule + Google suspension risk.</li>
-        </ul>
-      </div>
-    </article>
-  </section>
-
-  <!-- REPORT 2 -->
-  <section id="leak" class="block" aria-labelledby="leak-h">
-    <div class="sec-head"><h2 id="leak-h">Leak 2 — Unanswered</h2><p>Demo Report 2 · Missed-Call Leak Report</p></div>
-    <article class="report">
-      <div class="report-head">
-        <div><span class="pill amber">Demo · Sample test</span><h3>Test call: Tue 6:42 PM — voicemail, no callback</h3></div>
+        <div><span class="pill amber">Demo · Sample test</span><h3>Test lead: Tue 6:42 PM — voicemail, no callback</h3></div>
         <div class="score"><div class="label" style="margin:0">Result</div><b>Silence</b></div>
       </div>
       <div class="report-body">
         <span class="giant">~62%</span>
-        <p class="giant-label">Of small-business calls never reach a person.</p>
+        <p class="giant-label">Of small-business calls never reach a person. On a job, in a crawlspace, after hours — that customer rings your competitor next.</p>
         <div class="steps" aria-label="How the fix works">
-          <div class="step"><b>0:00 · Missed</b><p>Clock starts.</p></div>
-          <div class="step"><b>&lt; 0:30 · Text</b><p>Auto-text from your number.</p></div>
-          <div class="step"><b>&lt; 5 min · Leads</b><p>Web leads texted fast.</p></div>
-          <div class="step"><b>Reply · Human</b><p>Person books them.</p></div>
+          <div class="step"><b>0:00 · Lead lands</b><p>Call, form, Google or Facebook.</p></div>
+          <div class="step"><b>&lt; 1 min · Reply</b><p>Instant follow-up, 24/7.</p></div>
+          <div class="step"><b>Missed call</b><p>Automatic text-back.</p></div>
+          <div class="step"><b>Until booked</b><p>Follow-up sequence until they book or opt out.</p></div>
         </div>
         <div class="grid2">
           <div class="calc" aria-labelledby="calc1-h">
             <h4 id="calc1-h">Your leak, in dollars</h4>
             <p>Drag to your numbers.</p>
-            <div class="field"><label>Calls per week <output id="o-calls">50</output></label><input type="range" id="i-calls" min="10" max="200" step="5" value="50"></div>
-            <div class="field"><label>Share missed <output id="o-missed">62%</output></label><input type="range" id="i-missed" min="10" max="80" step="1" value="62"></div>
-            <div class="field"><label>Average job value ($)</label><input type="number" id="i-value" min="50" step="10" value="320"></div>
-            <div class="field"><label>Close rate if reached <output id="o-close">30%</output></label><input type="range" id="i-close" min="5" max="70" step="5" value="30"></div>
+            <div class="field"><label>Calls &amp; leads per week <output id="o-calls">50</output></label><input type="range" id="i-calls" min="10" max="200" step="5" value="50"></div>
+            <div class="field"><label>Share answered late / missed <output id="o-missed">62%</output></label><input type="range" id="i-missed" min="10" max="80" step="1" value="62"></div>
+            <div class="field"><label>Average job value ($)</label><input type="number" id="i-value" min="50" step="10" value="650"></div>
+            <div class="field"><label>Close rate if reached fast <output id="o-close">30%</output></label><input type="range" id="i-close" min="5" max="70" step="5" value="30"></div>
             <div class="calc-result">
-              <div><b id="r-missed">31</b><span>missed calls / week</span></div>
+              <div><b id="r-missed">31</b><span>leads waiting / week</span></div>
               <div><b id="r-jobs">9.3</b><span>jobs that could close / week</span></div>
-              <div class="full"><b id="r-month">$12,915 / mo</b><span>leaking — estimate, not a promise</span></div>
+              <div class="full"><b id="r-month">$26,235 / mo</b><span>at risk — estimate, not a promise</span></div>
             </div>
           </div>
           <div>
             <ul class="bullets" style="margin-top:6px">
               <li><strong>100×</strong>&nbsp;higher contact odds at 5 min vs 30 min. <a href="https://www.expertise.ai/stats/speed-to-lead-statistics" target="_blank" rel="noopener">Oldroyd / InsideSales</a></li>
               <li><strong>~80%</strong>&nbsp;of voicemail callers hang up, no message. <a href="https://www.savemycalls.ai/blog/missed-call-statistics" target="_blank" rel="noopener">Hiya</a></li>
-              <li><strong>Fix:</strong>&nbsp;text-back &lt;30 sec + 5 follow-ups over 5 days.</li>
+              <li><strong>Fix:</strong>&nbsp;instant lead follow-up on every source, missed-call text-back and speed-to-lead bundled in, plus automatic review requests after every finished job.</li>
             </ul>
-            <p style="font-size:12.5px;color:var(--muted);margin-top:14px">Setup: A2P 10DLC + TCPA opt-out, in your name. Only people who contacted you get texted. “85% never call back” not used — no traceable source.</p>
+            <p style="font-size:12.5px;color:var(--muted);margin-top:14px">Only people who contacted you get messaged, with opt-out on every sequence. “85% never call back” not used — no traceable source.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- REPORT 2 -->
+  <section id="estimates" class="block" aria-labelledby="estimates-h">
+    <div class="sec-head"><h2 id="estimates-h">Leak 2 — Estimates die in silence</h2><p>Demo Report 2 · Unsold-Estimate Recovery Report</p></div>
+    <article class="report">
+      <div class="report-head">
+        <div><span class="pill amber">Demo · Sample data</span><h3>Summit Air &amp; Plumbing — open quotes this month</h3></div>
+        <div class="score"><div class="label" style="margin:0">Chased</div><b>0 of 38</b></div>
+      </div>
+      <div class="report-body">
+        <span class="giant">Day 1 · 3 · 7 · 14 · 30</span>
+        <p class="giant-label">Quotes rarely die because of price — they die because nobody follows up. One polite chase turns “we’ll think about it” back into booked work.</p>
+        <div class="grid2">
+          <div class="calc light" aria-labelledby="calc2-h">
+            <h4 id="calc2-h">Your unsold estimates, in dollars</h4>
+            <p>Drag to your numbers.</p>
+            <div class="field"><label>Estimates sent per month <output id="o-appts">40</output></label><input type="range" id="i-appts" min="5" max="200" step="5" value="40"></div>
+            <div class="field"><label>Share that never close <output id="o-noshow">60%</output></label><input type="range" id="i-noshow" min="10" max="90" step="5" value="60"></div>
+            <div class="field"><label>Average estimate value ($)</label><input type="number" id="i-chair" min="100" step="50" value="4500"></div>
+            <div class="calc-result">
+              <div><b id="r-empty">24</b><span>unsold estimates / month</span></div>
+              <div><b id="r-saved">~$10,800 / mo</b><span>if just 1 in 10 comes back</span></div>
+              <div class="full"><b id="r-chairmonth">$108,000 / mo</b><span>quoted and left silent — sizing only</span></div>
+            </div>
+          </div>
+          <div>
+            <ul class="checks" style="margin-bottom:14px">
+              <li><span>Today</span><b>Sent once, never chased</b></li>
+              <li><span>With the system</span><b>Day 1 / 3 / 7 / 14 / 30 chase</b></li>
+              <li><span>Replies</span><b>Routed straight to you</b></li>
+            </ul>
+            <ul class="bullets">
+              <li><strong>Written like your office sent it</strong>&nbsp;— polite, personal, no pressure scripts.</li>
+              <li><strong>Dead quotes get a clear “no”</strong>&nbsp;instead of silence; live ones come back as jobs.</li>
+              <li><strong>Fix:</strong>&nbsp;every open quote entered into the chase automatically, reported monthly in plain numbers.</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -233,133 +261,114 @@
   </section>
 
   <!-- REPORT 3 -->
-  <section id="chair" class="block" aria-labelledby="chair-h">
-    <div class="sec-head"><h2 id="chair-h">Leak 3 — Empty chairs</h2><p>Demo Report 3 · Empty-Chair Report</p></div>
+  <section id="reactivation" class="block" aria-labelledby="reactivation-h">
+    <div class="sec-head"><h2 id="reactivation-h">Leak 3 — A list nobody mails</h2><p>Demo Report 3 · Database Reactivation Report</p></div>
     <article class="report">
       <div class="report-head">
-        <div><span class="pill amber">Demo · Sample data</span><h3>Riverside today: phone-only, no deposit</h3></div>
-        <div class="score"><div class="label" style="margin:0">Flow</div><b>Slot dies</b></div>
+        <div><span class="pill amber">Demo · Sample data</span><h3>Summit past customers: 1,200 invoices, last contacted — never</h3></div>
+        <div class="score"><div class="label" style="margin:0">Ad spend</div><b>$0</b></div>
       </div>
       <div class="report-body">
-        <span class="giant">~23%</span>
-        <p class="giant-label">Average no-show rate. Empty slots can't be resold tomorrow.</p>
-        <div class="grid2">
-          <div class="calc light" aria-labelledby="calc2-h">
-            <h4 id="calc2-h">Your empty chairs, in dollars</h4>
-            <p>Drag to your numbers.</p>
-            <div class="field"><label>Appointments per week <output id="o-appts">40</output></label><input type="range" id="i-appts" min="10" max="150" step="5" value="40"></div>
-            <div class="field"><label>No-show / late-cancel rate <output id="o-noshow">23%</output></label><input type="range" id="i-noshow" min="3" max="40" step="1" value="23"></div>
-            <div class="field"><label>Value per appointment ($)</label><input type="number" id="i-chair" min="25" step="5" value="200"></div>
-            <div class="calc-result">
-              <div><b id="r-empty">9.2</b><span>empty chairs / week</span></div>
-              <div><b id="r-saved">~$2,305 / mo</b><span>recoverable — reminders alone</span></div>
-              <div class="full"><b id="r-chairmonth">$7,973 / mo</b><span>walking out the door</span></div>
-            </div>
-          </div>
-          <div>
-            <ul class="checks" style="margin-bottom:14px">
-              <li><span>Booking</span><b>Phone → online</b></li>
-              <li><span>Reminders</span><b>Email → text + email</b></li>
-              <li><span>Cancellation</span><b>Dies → backfilled</b></li>
-            </ul>
-            <ul class="bullets">
-              <li><strong>−28.9%</strong>&nbsp;no-shows with automated reminders, 29 studies. <a href="https://aitooldaily.net/ai-scheduling-small-business-no-shows/" target="_blank" rel="noopener">Cochrane</a></li>
-              <li><strong>Fix:</strong>&nbsp;booking + reminders + 1-tap reschedule + deposit + backfill.</li>
-            </ul>
-          </div>
+        <span class="giant">1,200 names</span>
+        <p class="giant-label">Every past customer is a future job — a tune-up, a replacement, a referral. They already trust you and already paid you once.</p>
+        <div class="steps" aria-label="Seasonal campaigns">
+          <div class="step"><b>Before summer</b><p>AC tune-up offers.</p></div>
+          <div class="step"><b>Before winter</b><p>Furnace checks.</p></div>
+          <div class="step"><b>Slow months</b><p>Drain &amp; water-heater offers.</p></div>
+          <div class="step"><b>Every campaign</b><p>Replies routed to you, results reported.</p></div>
         </div>
+        <ul class="bullets">
+          <li><strong>No ad spend</strong>&nbsp;— work from people who already know your name.</li>
+          <li><strong>Fix:</strong>&nbsp;seasonal reactivation campaigns, done for you, with opt-out respected on every send.</li>
+        </ul>
       </div>
     </article>
   </section>
 
-  <!-- GROWTH -->
+  <!-- BEFORE / AFTER -->
   <section id="growth" class="block" aria-labelledby="growth-h">
     <div class="sec-head"><h2 id="growth-h">Before → After</h2><p>Same sample business. System state, not a revenue promise.</p></div>
     <div class="growth">
       <div class="gcol before">
         <h3>❌ Today</h3>
         <ul>
-          <li><b>11 reviews · 4.2★</b><span>Invisible</span></li>
-          <li><b>31 missed / wk</b><span>≈ $12.9k/mo leaking</span></li>
-          <li><b>9.2 empty / wk</b><span>≈ $8k/mo walking out</span></li>
+          <li><b>New leads</b><span>Answered hours later, or never</span></li>
+          <li><b>Unsold estimates</b><span>Sent once, never chased</span></li>
+          <li><b>Past customers</b><span>Never contacted again</span></li>
         </ul>
       </div>
       <div class="arrow" aria-hidden="true">→</div>
       <div class="gcol after">
-        <h3>✓ With the package</h3>
+        <h3>✓ With the system</h3>
         <ul>
-          <li><b>Every visit asks</b><span>Reviews compound monthly</span></li>
-          <li><b>Every caller reached</b><span>Text &lt;30 sec</span></li>
-          <li><b>Every slot defended</b><span>Reminders + backfill</span></li>
+          <li><b>Every lead replied to</b><span>Under a minute, followed up until booked</span></li>
+          <li><b>Every estimate chased</b><span>Day 1 / 3 / 7 / 14 / 30 — replies to you</span></li>
+          <li><b>Every list reactivated</b><span>Seasonal campaigns, no ad spend</span></li>
         </ul>
       </div>
     </div>
     <div class="mile">
-      <div><b>Month 1</b><p><strong>Live.</strong> All 3 systems on.</p></div>
-      <div><b>Months 2–3</b><p><strong>Compounding.</strong> Fresh reviews weekly.</p></div>
-      <div><b>Every month</b><p><strong>Proof.</strong> 1-page report, real numbers.</p></div>
+      <div><b>Step 1 · Free</b><p><strong>Free video audit.</strong> Where your leads leak, what your estimates are doing, what we’d install first.</p></div>
+      <div><b>Step 2 · Pilot</b><p><strong>14–21 day pilot.</strong> One part of the system live on your real leads, under a simple pilot agreement.</p></div>
+      <div><b>Step 3 · Your call</b><p><strong>Keep it, or don’t.</strong> Monthly agreement if it earns its place — walk away owing nothing further if it doesn’t.</p></div>
     </div>
   </section>
 
-  <!-- BOOKING DEMO -->
-  <section id="booking" class="block" aria-labelledby="booking-h">
-    <div class="sec-head"><h2 id="booking-h">Try it — booking</h2><p>Demo only — no booking is made, nothing saved.</p></div>
+  <!-- FLOW -->
+  <section id="flow" class="block" aria-labelledby="flow-h">
+    <div class="sec-head"><h2 id="flow-h">Three steps, all by message</h2><p>No call. No meeting. No pressure — at any step.</p></div>
     <article class="report"><div class="report-body">
-      <div class="booking">
-        <div>
-          <div class="label">1 · Service — Riverside Dental (sample)</div>
-          <div class="svc" role="group" aria-label="Services">
-            <button type="button" data-svc="New Patient Exam" aria-pressed="true"><b>New Patient Exam</b><span>60 min</span></button>
-            <button type="button" data-svc="Cleaning &amp; Polish" aria-pressed="false"><b>Cleaning &amp; Polish</b><span>45 min</span></button>
-            <button type="button" data-svc="Tooth Pain — Urgent Slot" aria-pressed="false"><b>Tooth Pain — Urgent Slot</b><span>30 min</span></button>
-          </div>
-          <div class="label" style="margin-top:20px">2 · Time — sample availability</div>
-          <div class="slots" role="group" aria-label="Times">
-            <button type="button" class="slot" data-slot="Tomorrow · 9:00 AM" aria-pressed="true">Tomorrow · 9:00 AM</button>
-            <button type="button" class="slot" data-slot="Tomorrow · 11:30 AM" aria-pressed="false">Tomorrow · 11:30 AM</button>
-            <button type="button" class="slot" data-slot="Tomorrow · 2:15 PM" aria-pressed="false">Tomorrow · 2:15 PM</button>
-            <button type="button" class="slot" data-slot="Fri · 10:00 AM" aria-pressed="false">Fri · 10:00 AM</button>
-            <button type="button" class="slot" data-slot="Fri · 4:30 PM" aria-pressed="false">Fri · 4:30 PM</button>
-          </div>
-        </div>
-        <div>
-          <div class="label">3 · Customer sees</div>
-          <div class="confirm" id="confirm" aria-live="polite">
-            <b style="font-size:18px">✓ You're booked — <span id="c-svc">New Patient Exam</span></b>
-            <p style="margin:8px 0;color:var(--muted);font-size:14.5px"><span id="c-slot">Tomorrow · 9:00 AM</span> · Riverside Dental Studio (sample)<br>Text + email confirmation. 1-tap reschedule.</p>
-            <p style="margin:0;font-size:13px;color:var(--muted)">Demo only. Deposit policy shows here in production.</p>
-          </div>
-          <p style="font-size:13px;color:var(--muted);margin-top:12px">Software is cheap (Calendly ~$10–12/mo, Square $0 solo). You pay for setup + a system that stays on.</p>
-        </div>
+      <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+        <div class="step"><b>1 · Free video audit</b><p>Message us and we record a short personal video audit of your business. Free, yours to keep either way.</p></div>
+        <div class="step"><b>2 · 14–21 day pilot</b><p>We sign a simple pilot agreement and run one part of the system live, so you judge it on your own numbers.</p></div>
+        <div class="step"><b>3 · Keep it, or don’t</b><p>If the pilot earns its place, we sign the monthly agreement. If not, you keep the audit and the pilot results.</p></div>
       </div>
+      <p style="font-size:13px;color:var(--muted);margin:0">Everything happens by message and email. There is no sales call at any step.</p>
     </div></article>
   </section>
 
   <!-- PRICING -->
   <section id="pricing" class="block" aria-labelledby="pricing-h">
-    <div class="sec-head"><h2 id="pricing-h">The honest price</h2><p>One price. All three systems.</p></div>
+    <div class="sec-head"><h2 id="pricing-h">Pick your level of done</h2><p>Honest price. Month-to-month after the pilot.</p></div>
     <div class="report"><div class="report-body">
-      <div class="grid2">
-        <div>
-          <div style="font-family:'Anton','Arial Narrow',sans-serif;font-size:clamp(64px,8vw,96px);font-weight:400;line-height:1;transform:skewX(-5deg);color:var(--mint-dark)">$349<span style="font-size:18px;color:#3C3C4C;font-weight:600"> /mo</span></div>
-          <ul class="bullets" style="margin-top:16px">
-            <li>Month 1: all 3 live</li>
-            <li>Texting at cost, agreed up front</li>
-            <li>Never promised: rankings, counts, jobs</li>
+      <div class="tiers">
+        <div class="tier">
+          <div class="tname">Starter</div>
+          <div class="tamt">$350<span> /mo</span></div>
+          <p>For shops that mainly need no lead left waiting.</p>
+          <ul class="bullets">
+            <li>Instant follow-up on every new lead (under a minute, 24/7)</li>
+            <li>Missed-call text-back</li>
+            <li>Review requests after every job</li>
+            <li>Monthly report in plain numbers</li>
           </ul>
         </div>
-        <div>
-          <div class="label">Buy the pieces yourself?</div>
-          <table class="market">
-            <tr><th>Comparable</th><th>Price</th></tr>
-            <tr><td>Review Rover / GatherUp</td><td>$97–99/mo</td></tr>
-            <tr><td>Birdeye</td><td>~$299–449/mo</td></tr>
-            <tr><td>Podium</td><td>~$399–599/mo</td></tr>
-            <tr><td>Managed agencies</td><td>$575–1,500/mo</td></tr>
-            <tr class="ours"><td>This package — done for you</td><td>$349/mo</td></tr>
-          </table>
+        <div class="tier featured">
+          <div class="tname">Growth · Most shops start here</div>
+          <div class="tamt">$650<span> /mo</span></div>
+          <p>Everything in Starter, plus the money-maker.</p>
+          <ul class="bullets">
+            <li>Unsold-estimate chase — Day 1 / 3 / 7 / 14 / 30 on every open quote</li>
+            <li>Replies routed straight to you</li>
+            <li>Booking confirmations + reminders (fewer no-shows)</li>
+          </ul>
+        </div>
+        <div class="tier">
+          <div class="tname">Full</div>
+          <div class="tamt">$950<span> /mo</span></div>
+          <p>Everything in Growth, plus the list you already own.</p>
+          <ul class="bullets">
+            <li>Database reactivation campaigns (seasonal, done for you)</li>
+            <li>Past-customer offers before peak season</li>
+            <li>Priority tweaks and campaign planning each month</li>
+          </ul>
         </div>
       </div>
+      <div class="outcome">
+        <h4>Prefer to pay for results?</h4>
+        <p><b>Per-outcome pricing is available</b> — a few dollars per outcome the system produces (a qualified conversation started, an old estimate re-engaged, a job booked from a reactivation). We agree the outcome and the price per outcome in writing before anything starts. Ask about it in your audit message.</p>
+      </div>
+      <p style="font-size:13.5px;color:#3C3C4C;margin:16px 0 0">Entry is always the same: <strong>free video audit</strong>, then a 14–21 day pilot under a signed pilot agreement. No setup surprise, no sales call. Texting/usage is passed through at cost — no markup. <strong>No ranking or revenue guarantees</strong> — anyone who promises those is guessing. What we guarantee is the work: every lead followed up, every estimate chased, every campaign sent, reported to you monthly.</p>
     </div></div>
   </section>
 
@@ -368,6 +377,7 @@
     <div class="contact">
       <p style="font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey-dark);font-weight:600;margin:0">Prepared by</p>
       <h2 id="contact-h">rackelez</h2>
+      <p style="margin:0 0 18px;color:#3C3C4C;font-size:15px">Your next estimate doesn’t have to die quietly. Message us or email <a href="mailto:danish@plantai.site">danish@plantai.site</a> for your free video audit — everything is handled by message, no call needed.</p>
       <div class="contact-grid">
         <div><span class="label" style="margin:0">Name</span><b>Danish Kaleem</b></div>
         <div><span class="label" style="margin:0">Company</span><b>rackelez</b></div>
@@ -379,9 +389,9 @@
 </main>
 
 <footer><div class="wrap">
-  Demo Reports Kit — $349/mo · Danish Kaleem · rackelez · plantai.site · danish@plantai.site · “Riverside Dental Studio” is fictional, DEMO only. No booking made, nothing saved — calculators run in-browser only.<br>
-  Sources (small print): BrightLocal Review Survey 2026 via <a href="https://makeitloud.net/research/online-reviews-and-local-buying-decisions/" target="_blank" rel="noopener">makeitloud.net</a> &amp; <a href="https://cufinder.io/blog/statistics/online-review-statistics/" target="_blank" rel="noopener">cufinder.io</a> · Missed calls: 411 Locals / Hiya via <a href="https://www.savemycalls.ai/blog/missed-call-statistics" target="_blank" rel="noopener">SaveMyCalls</a> · Speed-to-lead: <a href="https://www.expertise.ai/stats/speed-to-lead-statistics" target="_blank" rel="noopener">Oldroyd/InsideSales</a> · No-shows: <a href="https://trtc.io/blog/details/no-show-statistics-cost-by-industry" target="_blank" rel="noopener">TRTC (105 studies)</a> · Reminders −28.9%: <a href="https://aitooldaily.net/ai-scheduling-small-business-no-shows/" target="_blank" rel="noopener">Hasvold &amp; Wootton / Cochrane (29 studies)</a> · Google figures “according to Google” via <a href="https://tagsclick.com/google-business-profile-statistics/" target="_blank" rel="noopener">tagsclick.com</a>.<br>
-  Hedges: complaint counts in research are sampled, not totals · “~47% under 20 reviews” is secondary reporting — re-check BrightLocal before ad use · Salon no-show sources disagree (Zenoti 2025: 3% with reminder software already running) · Estimates from calculators are sizing only, not promises.
+  Demo Reports Kit · Danish Kaleem · rackelez · plantai.site · danish@plantai.site · “Summit Air &amp; Plumbing” is fictional, DEMO only. Nothing is booked or saved — calculators run in-browser only.<br>
+  Sources (small print): Missed calls ~62%: 411 Locals / Google CallJoy, via <a href="https://www.savemycalls.ai/blog/missed-call-statistics" target="_blank" rel="noopener">SaveMyCalls</a> · Voicemail hang-ups ~80%: Hiya, same source · Speed-to-lead 100×: <a href="https://www.expertise.ai/stats/speed-to-lead-statistics" target="_blank" rel="noopener">Oldroyd/InsideSales</a>.<br>
+  Hedges: calculator figures are sizing estimates from your inputs, not promises · how much work the system recovers depends on your lead volume, estimate volume and list size.
 </div></footer>
 
 <script>
@@ -405,30 +415,12 @@
     var a=+ap.value, n=+ns.value, v=+ch.value||0;
     document.getElementById("o-appts").textContent=a;
     document.getElementById("o-noshow").textContent=n+"%";
-    var empty=a*n/100, monthly=empty*v*4.33;
-    document.getElementById("r-empty").textContent=empty.toFixed(1);
+    var unsold=a*n/100, monthly=unsold*v;
+    document.getElementById("r-empty").textContent=Math.round(unsold);
     document.getElementById("r-chairmonth").textContent=fmt(monthly)+" / mo";
-    document.getElementById("r-saved").textContent="~"+fmt(monthly*0.289)+" / mo";
+    document.getElementById("r-saved").textContent="~"+fmt(monthly*0.1)+" / mo";
   }
   [ap,ns,ch].forEach(function(el){ el.addEventListener("input",calc2); }); calc2();
-  var svc="New Patient Exam", slot="Tomorrow · 9:00 AM";
-  function paint(){
-    document.getElementById("c-svc").textContent=svc;
-    document.getElementById("c-slot").textContent=slot;
-  }
-  document.querySelectorAll(".svc button").forEach(function(b){
-    b.addEventListener("click",function(){
-      document.querySelectorAll(".svc button").forEach(function(x){x.setAttribute("aria-pressed","false");});
-      b.setAttribute("aria-pressed","true"); svc=b.getAttribute("data-svc").replace("&amp;","&"); paint();
-    });
-  });
-  document.querySelectorAll(".slot").forEach(function(b){
-    b.addEventListener("click",function(){
-      document.querySelectorAll(".slot").forEach(function(x){x.setAttribute("aria-pressed","false");});
-      b.setAttribute("aria-pressed","true"); slot=b.getAttribute("data-slot"); paint();
-    });
-  });
-  paint();
 })();
 </script>
 </body>
